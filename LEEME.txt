@@ -1,0 +1,5 @@
+Archivos:
+- index.html  -> la web. Abrelo con el Bloc de notas para editar textos y fotos.
+- estilos.css -> el diseno. No hace falta tocarlo.
+- fotos/      -> tus imagenes.
+Los tres tienen que estar siempre juntos. Para verla, doble clic en index.html.

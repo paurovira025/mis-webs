@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Claudia Ardid Fisioterapia</title>
+<meta name="description" content="Fisioterapia en Tarragona: punción seca, electropunción, Indiba y terapia manual. Pide cita por WhatsApp.">
+<!-- El diseño está en estilos.css. No hace falta tocarlo. -->
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<!--
+  CÓMO EDITAR ESTA WEB (con el Bloc de notas):
+  - Fotos: busca las líneas  <img src="fotos/....jpg">  y cambia el nombre, o pon tus fotos en la carpeta "fotos" con esos nombres.
+  - Textos: están tal cual en este archivo. Cambia lo que quieras entre los símbolos > y <
+  - Teléfono de WhatsApp: busca 34618448233 y cámbialo (con el 34 delante, sin espacios ni +).
+  - Frases del mapa del dolor: al final del archivo, dentro de <script>.
+-->
+
+<!-- ===== CABECERA Y MENÚ ===== -->
+<header class="sticky top-0 z-20 border-b border-petrol/10 bg-white/90 backdrop-blur">
+ <div class="wrap flex h-18 items-center justify-between gap-4">
+  <a class="leading-none text-petrol" href="#inicio">
+   <span class="block font-display text-2xl">
+    Claudia Ardid
+   </span>
+   <span class="text-sm text-[#0b7d78]">
+    Fisioterapia en Tarragona
+   </span>
+  </a>
+  <nav class="hidden gap-8 text-base md:flex">
+   <a href="#dolor">
+    Tu dolor
+   </a>
+   <a href="#tratamientos">
+    Tratamientos
+   </a>
+   <a href="#equipo">
+    Equipo
+   </a>
+   <a href="#contacto">
+    Contacto
+   </a>
+  </nav>
+  <a class="btn !px-5 !py-2.5 whitespace-nowrap" href="https://wa.me/34618448233?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20cita." rel="noopener noreferrer" target="_blank">
+   Pedir cita
+  </a>
+ </div>
+</header>
+<!-- ===== CONTENIDO ===== -->
+<main id="inicio">
+ <section class="wrap grid items-center gap-12 py-14 md:grid-cols-[1.15fr_.85fr] md:py-20">
+  <div>
+   <h1 class="text-[clamp(2.9rem,6.4vw,5.25rem)] text-petrol">
+    Vuelve a moverte sin pensar en el dolor
+   </h1>
+   <p class="mt-7 max-w-lg text-xl">
+    Fisioterapia cercana en Tarragona. Buscamos el origen de tu molestia, te explicamos cada paso y decidimos contigo cómo tratarla.
+   </p>
+   <div class="mt-9 flex flex-wrap items-center gap-x-8 gap-y-4">
+    <a class="btn" href="https://wa.me/34618448233?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20cita." rel="noopener noreferrer" target="_blank">
+     Escribir por WhatsApp
+    </a>
+    <a class="border-b-2 border-turq pb-1 font-semibold text-petrol" href="#dolor">
+     Ver qué tratamos
+    </a>
+   </div>
+  </div>
+  <div class="relative overflow-hidden bg-gradient-to-b from-[#0f5560] to-deep arch mx-auto aspect-[4/5] w-full max-w-md">
+   <div class="absolute inset-4 flex flex-col items-center justify-center gap-3 rounded-[inherit] border-2 border-dashed border-turq/70 p-4 text-center text-white">
+    <svg aria-hidden="true" class="size-12 text-turq" fill="none" stroke="currentColor" stroke-width="1.4" viewbox="0 0 24 24">
+     <rect height="16" rx="3" width="18" x="3" y="4">
+     </rect>
+     <circle cx="9" cy="10" r="1.8">
+     </circle>
+     <path d="m4 18 5-5 4 4 3-3 4 4">
+     </path>
+    </svg>
+    <span class="font-semibold">
+     Aquí va la foto principal
+    </span>
+    <span class="text-sm text-white/65">
+     Archivo: portada.jpg
+    </span>
+   </div>
+   <!-- FOTO: pon tu imagen en la carpeta "fotos" con el nombre portada.jpg -->
+   <img alt="Sesión en Claudia Ardid Fisioterapia" class="absolute inset-0 size-full object-cover" onerror="this.remove()" src="fotos/portada.jpg"/>
+  </div>
+ </section>
+ <!-- ===== MAPA DEL DOLOR (los textos de cada zona están al final del archivo) ===== -->
+<section class="bg-petrol text-white py-20 md:py-28" id="dolor">
+  <div class="wrap">
+   <h2>
+    ¿Dónde te duele?
+   </h2>
+   <p class="mt-4 max-w-xl text-white/75">
+    Toca una zona y lee lo que cuenta alguien que llegó con lo mismo.
+   </p>
+   <div class="mt-12 grid gap-10 lg:grid-cols-[14rem_19rem_1fr] lg:items-center">
+    <div aria-label="Zonas del cuerpo" class="flex flex-wrap gap-2 lg:flex-col lg:items-start" role="group">
+     <button aria-pressed="true" class="cursor-pointer rounded-full border px-4 py-2 text-left text-base transition-colors border-turq bg-turq font-semibold text-deep" data-zona="cuello" type="button">
+      Cuello y cervicales
+     </button>
+     <button aria-pressed="false" class="cursor-pointer rounded-full border px-4 py-2 text-left text-base transition-colors border-white/25 hover:border-turq" data-zona="hombro" type="button">
+      Hombro
+     </button>
+     <button aria-pressed="false" class="cursor-pointer rounded-full border px-4 py-2 text-left text-base transition-colors border-white/25 hover:border-turq" data-zona="espalda" type="button">
+      Espalda y trapecio
+     </button>
+     <button aria-pressed="false" class="cursor-pointer rounded-full border px-4 py-2 text-left text-base transition-colors border-white/25 hover:border-turq" data-zona="codo" type="button">
+      Codo
+     </button>
+     <button aria-pressed="false" class="cursor-pointer rounded-full border px-4 py-2 text-left text-base transition-colors border-white/25 hover:border-turq" data-zona="cadera" type="button">
+      Ingle y glúteo
+     </button>
+     <button aria-pressed="false" class="cursor-pointer rounded-full border px-4 py-2 text-left text-base transition-colors border-white/25 hover:border-turq" data-zona="pierna" type="button">
+      Pierna y periostitis
+     </button>
+     <button aria-pressed="false" class="cursor-pointer rounded-full border px-4 py-2 text-left text-base transition-colors border-white/25 hover:border-turq" data-zona="pie" type="button">
+      Tobillo y pie
+     </button>
+    </div>
+    <svg aria-hidden="true" class="mx-auto h-[26rem] w-auto lg:h-[32rem]" viewbox="0 0 240 440">
+     <g fill="#0d4a55" stroke="#7fd8d3" stroke-linejoin="round" stroke-opacity=".55" stroke-width="1.2">
+      <ellipse cx="120" cy="36" rx="21" ry="26">
+      </ellipse>
+      <path d="M111 60 C111 72 108 78 98 81 C84 85 72 88 68 102 C63 118 61 140 57 162 C52 184 45 206 41 232 C39 244 41 256 47 257 C53 257 55 246 56 236 C63 214 70 192 74 172 C78 155 82 138 86 126 C88 148 94 164 93 180 C90 198 83 208 84 232 C85 262 92 296 96 322 C93 344 93 364 97 392 C98 404 96 410 88 420 C84 427 92 429 102 427 C110 425 111 418 110 406 C113 380 117 356 114 326 C116 298 118 262 120 236 C122 262 124 298 126 326 C123 356 127 380 130 406 C129 418 130 425 138 427 C148 429 156 427 152 420 C144 410 142 404 143 392 C147 364 147 344 144 322 C148 296 155 262 156 232 C157 208 150 198 147 180 C146 164 152 148 154 126 C158 138 162 155 166 172 C170 192 177 214 184 236 C185 246 187 257 193 257 C199 256 201 244 199 232 C195 206 188 184 183 162 C179 140 177 118 172 102 C168 88 156 85 142 81 C132 78 129 72 129 60 Z">
+      </path>
+     </g>
+     <g class="cursor-pointer" data-zona="cuello">
+      <circle cx="120" cy="72" fill="transparent" r="17">
+      </circle>
+      <circle class="punto" cx="120" cy="72" fill="#fff" r="4">
+      </circle>
+     </g>
+     <g class="cursor-pointer" data-zona="hombro">
+      <circle cx="82" cy="98" fill="transparent" r="17">
+      </circle>
+      <circle class="punto" cx="82" cy="98" fill="#fff" r="4">
+      </circle>
+     </g>
+     <g class="cursor-pointer" data-zona="espalda">
+      <circle cx="138" cy="118" fill="transparent" r="17">
+      </circle>
+      <circle class="punto" cx="138" cy="118" fill="#fff" r="4">
+      </circle>
+     </g>
+     <g class="cursor-pointer" data-zona="codo">
+      <circle cx="179" cy="172" fill="transparent" r="17">
+      </circle>
+      <circle class="punto" cx="179" cy="172" fill="#fff" r="4">
+      </circle>
+     </g>
+     <g class="cursor-pointer" data-zona="cadera">
+      <circle cx="103" cy="209" fill="transparent" r="17">
+      </circle>
+      <circle class="punto" cx="103" cy="209" fill="#fff" r="4">
+      </circle>
+     </g>
+     <g class="cursor-pointer" data-zona="pierna">
+      <circle cx="142" cy="339" fill="transparent" r="17">
+      </circle>
+      <circle class="punto" cx="142" cy="339" fill="#fff" r="4">
+      </circle>
+     </g>
+     <g class="cursor-pointer" data-zona="pie">
+      <circle cx="98" cy="402" fill="transparent" r="17">
+      </circle>
+      <circle class="punto" cx="98" cy="402" fill="#fff" r="4">
+      </circle>
+     </g>
+     <circle class="ping2" cx="120" cy="72" fill="#19b7b0" id="ping" r="7">
+     </circle>
+    </svg>
+    <div aria-live="polite">
+     <blockquote class="text-3xl md:text-4xl" id="cita">
+      “Claudia me ayudó con mi dolor habitual de cuello.”
+     </blockquote>
+     <p class="mt-5 text-white/70" id="autor">
+      Adrián R., reseña en Google
+     </p>
+     <a class="mt-8 inline-block border-b-2 border-turq pb-1 font-semibold" href="https://wa.me/34618448233?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20cita.%20Me%20duele%3A%20cuello%20y%20cervicales." id="enlace-zona" rel="noopener noreferrer" target="_blank">
+      Consultar mi caso por WhatsApp
+     </a>
+    </div>
+   </div>
+  </div>
+ </section>
+ <!-- ===== TRATAMIENTOS ===== -->
+<section class="wrap py-20 md:py-28" id="tratamientos">
+  <h2 class="text-petrol">
+   Tratamientos
+  </h2>
+  <dl class="mt-12 grid gap-x-16 md:grid-cols-2">
+   <div class="border-t border-petrol/15 py-7">
+    <dt class="font-display text-3xl text-petrol">
+     Punción seca
+    </dt>
+    <dd class="mt-2 max-w-md">
+     Agujas finas sobre los puntos de tensión que originan el dolor o la rigidez.
+    </dd>
+   </div>
+   <div class="border-t border-petrol/15 py-7">
+    <dt class="font-display text-3xl text-petrol">
+     Electropunción
+    </dt>
+    <dd class="mt-2 max-w-md">
+     Punción seca combinada con electroestimulación, muy citada en casos de cuello, espalda y trapecio.
+    </dd>
+   </div>
+   <div class="border-t border-petrol/15 py-7">
+    <dt class="font-display text-3xl text-petrol">
+     Indiba
+    </dt>
+    <dd class="mt-2 max-w-md">
+     Radiofrecuencia para acompañar la recuperación de tejidos sobrecargados.
+    </dd>
+   </div>
+   <div class="border-t border-petrol/15 py-7">
+    <dt class="font-display text-3xl text-petrol">
+     Terapia manual
+    </dt>
+    <dd class="mt-2 max-w-md">
+     Masaje y técnicas con las manos para soltar la musculatura y recuperar movimiento.
+    </dd>
+   </div>
+   <div class="border-t border-petrol/15 py-7">
+    <dt class="font-display text-3xl text-petrol">
+     Fisioterapia deportiva
+    </dt>
+    <dd class="mt-2 max-w-md">
+     Sobrecargas, tendinitis y puesta a punto antes de competir.
+    </dd>
+   </div>
+   <div class="border-t border-petrol/15 py-7">
+    <dt class="font-display text-3xl text-petrol">
+     Ejercicios para casa
+    </dt>
+    <dd class="mt-2 max-w-md">
+     Pautas sencillas para que la mejoría se mantenga entre sesiones.
+    </dd>
+   </div>
+  </dl>
+ </section>
+ <!-- ===== CLAUDIA Y SU EQUIPO (foto claudia.jpg) ===== -->
+<section class="bg-foam py-20 md:py-28" id="equipo">
+  <div class="wrap grid items-center gap-12 md:grid-cols-[.8fr_1.2fr]">
+   <div class="relative overflow-hidden bg-gradient-to-b from-[#0f5560] to-deep arch mx-auto aspect-[3/4] w-full max-w-sm">
+    <div class="absolute inset-4 flex flex-col items-center justify-center gap-3 rounded-[inherit] border-2 border-dashed border-turq/70 p-4 text-center text-white">
+     <svg aria-hidden="true" class="size-12 text-turq" fill="none" stroke="currentColor" stroke-width="1.4" viewbox="0 0 24 24">
+      <rect height="16" rx="3" width="18" x="3" y="4">
+      </rect>
+      <circle cx="9" cy="10" r="1.8">
+      </circle>
+      <path d="m4 18 5-5 4 4 3-3 4 4">
+      </path>
+     </svg>
+     <span class="font-semibold">
+      Aquí va la foto de Claudia
+     </span>
+     <span class="text-sm text-white/65">
+      Archivo: claudia.jpg
+     </span>
+    </div>
+    <!-- FOTO: pon tu imagen en la carpeta "fotos" con el nombre claudia.jpg -->
+    <img alt="Claudia Ardid" class="absolute inset-0 size-full object-cover" onerror="this.remove()" src="fotos/claudia.jpg"/>
+   </div>
+   <div>
+    <h2 class="text-petrol">
+     Claudia y su equipo
+    </h2>
+    <p class="mt-6 max-w-xl text-xl">
+     Lo que más repiten los pacientes no es una técnica: es que se sienten escuchados.
+    </p>
+    <blockquote class="mt-10 max-w-xl text-3xl text-petrol">
+     “Claudia y Huc son increíbles, tanto como profesionales como personas. Desde el primer momento me sentí cómoda y escuchada.”
+    </blockquote>
+    <p class="mt-4">
+     Raluca R., reseña en Google
+    </p>
+    <p class="mt-10 max-w-xl">
+     En el centro te atienden Claudia Ardid, Huc y Meritxell, con el mismo trato: tiempo para tus preguntas y explicaciones claras.
+    </p>
+   </div>
+  </div>
+ </section>
+ <!-- ===== EL CENTRO (3 fotos) ===== -->
+ <section class="wrap pt-20 md:pt-28">
+  <h2 class="text-petrol">
+   El centro
+  </h2>
+  <div class="mt-12 grid gap-4 md:grid-cols-[1.4fr_1fr] md:grid-rows-2">
+   <div class="relative overflow-hidden bg-gradient-to-b from-[#0f5560] to-deep aspect-[4/3] rounded-2xl md:row-span-2 md:aspect-auto">
+    <div class="absolute inset-4 flex flex-col items-center justify-center gap-3 rounded-[inherit] border-2 border-dashed border-turq/70 p-4 text-center text-white">
+     <svg aria-hidden="true" class="size-12 text-turq" fill="none" stroke="currentColor" stroke-width="1.4" viewbox="0 0 24 24">
+      <rect height="16" rx="3" width="18" x="3" y="4">
+      </rect>
+      <circle cx="9" cy="10" r="1.8">
+      </circle>
+      <path d="m4 18 5-5 4 4 3-3 4 4">
+      </path>
+     </svg>
+     <span class="font-semibold">
+      Foto de la sala
+     </span>
+     <span class="text-sm text-white/65">
+      Archivo: centro-1.jpg
+     </span>
+    </div>
+    <!-- FOTO: pon tu imagen en la carpeta "fotos" con el nombre centro-1.jpg -->
+    <img alt="Sala de tratamiento" class="absolute inset-0 size-full object-cover" onerror="this.remove()" src="fotos/centro-1.jpg"/>
+   </div>
+   <div class="relative overflow-hidden bg-gradient-to-b from-[#0f5560] to-deep aspect-[16/10] rounded-2xl">
+    <div class="absolute inset-4 flex flex-col items-center justify-center gap-3 rounded-[inherit] border-2 border-dashed border-turq/70 p-4 text-center text-white">
+     <svg aria-hidden="true" class="size-12 text-turq" fill="none" stroke="currentColor" stroke-width="1.4" viewbox="0 0 24 24">
+      <rect height="16" rx="3" width="18" x="3" y="4">
+      </rect>
+      <circle cx="9" cy="10" r="1.8">
+      </circle>
+      <path d="m4 18 5-5 4 4 3-3 4 4">
+      </path>
+     </svg>
+     <span class="font-semibold">
+      Foto de la recepción
+     </span>
+     <span class="text-sm text-white/65">
+      Archivo: centro-2.jpg
+     </span>
+    </div>
+    <!-- FOTO: pon tu imagen en la carpeta "fotos" con el nombre centro-2.jpg -->
+    <img alt="Recepción" class="absolute inset-0 size-full object-cover" onerror="this.remove()" src="fotos/centro-2.jpg"/>
+   </div>
+   <div class="relative overflow-hidden bg-gradient-to-b from-[#0f5560] to-deep aspect-[16/10] rounded-2xl">
+    <div class="absolute inset-4 flex flex-col items-center justify-center gap-3 rounded-[inherit] border-2 border-dashed border-turq/70 p-4 text-center text-white">
+     <svg aria-hidden="true" class="size-12 text-turq" fill="none" stroke="currentColor" stroke-width="1.4" viewbox="0 0 24 24">
+      <rect height="16" rx="3" width="18" x="3" y="4">
+      </rect>
+      <circle cx="9" cy="10" r="1.8">
+      </circle>
+      <path d="m4 18 5-5 4 4 3-3 4 4">
+      </path>
+     </svg>
+     <span class="font-semibold">
+      Foto de un tratamiento
+     </span>
+     <span class="text-sm text-white/65">
+      Archivo: centro-3.jpg
+     </span>
+    </div>
+    <!-- FOTO: pon tu imagen en la carpeta "fotos" con el nombre centro-3.jpg -->
+    <img alt="Tratamiento en el centro" class="absolute inset-0 size-full object-cover" onerror="this.remove()" src="fotos/centro-3.jpg"/>
+   </div>
+  </div>
+ </section>
+ <!-- ===== TU PRIMERA VISITA ===== -->
+<section class="wrap py-20 md:py-28">
+  <h2 class="text-petrol">
+   Tu primera visita
+  </h2>
+  <ol class="mt-12 grid gap-10 md:grid-cols-4 md:gap-6">
+   <li class="border-t-2 border-turq pt-5">
+    <span class="font-display text-5xl text-[#0b7d78]">
+     1
+    </span>
+    <h3 class="mt-3 text-2xl text-petrol">
+     Te escuchamos
+    </h3>
+    <p class="mt-2">
+     Cuentas qué te pasa, desde cuándo y qué has probado ya.
+    </p>
+   </li>
+   <li class="border-t-2 border-turq pt-5">
+    <span class="font-display text-5xl text-[#0b7d78]">
+     2
+    </span>
+    <h3 class="mt-3 text-2xl text-petrol">
+     Buscamos el origen
+    </h3>
+    <p class="mt-2">
+     Valoramos la zona y te explicamos lo que vemos, con palabras claras.
+    </p>
+   </li>
+   <li class="border-t-2 border-turq pt-5">
+    <span class="font-display text-5xl text-[#0b7d78]">
+     3
+    </span>
+    <h3 class="mt-3 text-2xl text-petrol">
+     Decidimos contigo
+    </h3>
+    <p class="mt-2">
+     Te proponemos el tratamiento y tu opinión cuenta antes de empezar.
+    </p>
+   </li>
+   <li class="border-t-2 border-turq pt-5">
+    <span class="font-display text-5xl text-[#0b7d78]">
+     4
+    </span>
+    <h3 class="mt-3 text-2xl text-petrol">
+     Sigues en casa
+    </h3>
+    <p class="mt-2">
+     Te llevas ejercicios y recomendaciones para no volver al punto de partida.
+    </p>
+   </li>
+  </ol>
+ </section>
+ <!-- ===== OPINIONES DE PACIENTES ===== -->
+<section class="bg-deep py-20 text-white md:py-28">
+  <div class="wrap">
+   <h2>
+    Lo que cuentan al salir
+   </h2>
+   <div class="mt-12 gap-14 md:columns-2">
+    <figure class="mb-12 break-inside-avoid">
+     <blockquote class="text-2xl md:text-3xl">
+      “Con una sesión pude volver a descansar con los días mejoró hasta desaparecer.”
+     </blockquote>
+     <figcaption class="mt-3 text-turq">
+      Sandra G.
+     </figcaption>
+    </figure>
+    <figure class="mb-12 break-inside-avoid">
+     <blockquote class="text-2xl md:text-3xl">
+      “No podía andar más de 50 metros seguidos. A la tercera sesión dejé de tomar calmantes y empecé a poder andar con más facilidad.”
+     </blockquote>
+     <figcaption class="mt-3 text-turq">
+      Josep Maria R.
+     </figcaption>
+    </figure>
+    <figure class="mb-12 break-inside-avoid">
+     <blockquote class="text-2xl md:text-3xl">
+      “A Truly Exceptional Physiotherapist. Worth Travelling From Ireland For.”
+     </blockquote>
+     <figcaption class="mt-3 text-turq">
+      Eric B.
+     </figcaption>
+    </figure>
+    <figure class="mb-12 break-inside-avoid">
+     <blockquote class="text-2xl md:text-3xl">
+      “Explica de forma muy cercana su forma de trabajar, pero también tiene en cuenta la opinión del paciente. Un 10.”
+     </blockquote>
+     <figcaption class="mt-3 text-turq">
+      Irene O.
+     </figcaption>
+    </figure>
+    <figure class="mb-12 break-inside-avoid">
+     <blockquote class="text-2xl md:text-3xl">
+      “Valoro muchísimo que, a pesar de mi horario laboral complicado, siempre me han encontrado un hueco.”
+     </blockquote>
+     <figcaption class="mt-3 text-turq">
+      Fernando M.
+     </figcaption>
+    </figure>
+    <figure class="mb-12 break-inside-avoid">
+     <blockquote class="text-2xl md:text-3xl">
+      “Claudia nos ha atendido espléndidamente, enseguida se ganó la confianza de nuestra pequeña.”
+     </blockquote>
+     <figcaption class="mt-3 text-turq">
+      Elizabeth C.
+     </figcaption>
+    </figure>
+   </div>
+  </div>
+ </section>
+ <!-- ===== PREGUNTAS FRECUENTES ===== -->
+<section class="wrap grid gap-10 py-20 md:grid-cols-[.8fr_1.2fr] md:py-28">
+  <h2 class="text-petrol">
+   Antes de escribirnos
+  </h2>
+  <div>
+   <details class="border-t border-petrol/15 py-5 last:border-b">
+    <summary class="cursor-pointer text-xl font-semibold text-petrol">
+     ¿Cómo pido cita?
+    </summary>
+    <p class="mt-3 max-w-xl">
+     Por WhatsApp. Dinos qué te duele y qué horas te van bien, y te confirmamos el hueco.
+    </p>
+   </details>
+   <details class="border-t border-petrol/15 py-5 last:border-b">
+    <summary class="cursor-pointer text-xl font-semibold text-petrol">
+     ¿Puedo venir el mismo día?
+    </summary>
+    <p class="mt-3 max-w-xl">
+     Escríbenos cuanto antes. Si queda hueco te lo daremos, aunque con poco margen no siempre es posible. La cita queda reservada cuando te la confirmamos.
+    </p>
+   </details>
+   <details class="border-t border-petrol/15 py-5 last:border-b">
+    <summary class="cursor-pointer text-xl font-semibold text-petrol">
+     ¿La punción seca duele?
+    </summary>
+    <p class="mt-3 max-w-xl">
+     Cada persona la nota de forma distinta. Antes de empezar te explicamos qué vas a sentir, y si prefieres otra técnica, lo hablamos.
+    </p>
+   </details>
+  </div>
+ </section>
+ <!-- ===== CONTACTO Y HORARIO (el horario se edita en la tabla) ===== -->
+<section class="bg-foam py-20 md:py-28" id="contacto">
+  <div class="wrap grid gap-14 md:grid-cols-2">
+   <div>
+    <h2 class="text-petrol">
+     Cuéntanos qué te pasa
+    </h2>
+    <p class="mt-5 max-w-md text-xl">
+     Escríbenos por WhatsApp y buscamos un hueco que te encaje.
+    </p>
+    <a class="btn mt-8" href="https://wa.me/34618448233?text=Hola%2C%20me%20gustar%C3%ADa%20pedir%20cita." rel="noopener noreferrer" target="_blank">
+     Escribir por WhatsApp
+    </a>
+    <p class="mt-10">
+     <a class="font-semibold underline" href="tel:+34618448233">
+      +34 618 448 233
+     </a>
+    </p>
+    <p class="mt-4 max-w-xs">
+     Carrer Josep Català i Rufà, 1, local 7, 43004 Tarragona
+    </p>
+    <p class="mt-2">
+     <a class="font-semibold underline" href="https://www.google.com/maps/search/?api=1&query=Claudia%20Ardid%20Fisioterapia%2C%20Carrer%20Josep%20Catal%C3%A0%20i%20Ruf%C3%A0%2C%201%2C%20local%207%2C%2043004%20Tarragona" rel="noopener noreferrer" target="_blank">
+      Cómo llegar
+     </a>
+    </p>
+   </div>
+   <div>
+    <h3 class="text-3xl text-petrol">
+     Horario
+    </h3>
+    <table class="mt-5 w-full text-left">
+     <tbody>
+      <tr class="border-b border-petrol/15" data-dia="1">
+       <th class="py-3 pr-3 align-top font-[inherit]" scope="row">
+        Lunes
+       </th>
+       <td class="py-3 text-right">
+        9:00–14:00 y 15:00–20:00
+       </td>
+      </tr>
+      <tr class="border-b border-petrol/15" data-dia="2">
+       <th class="py-3 pr-3 align-top font-[inherit]" scope="row">
+        Martes
+       </th>
+       <td class="py-3 text-right">
+        9:00–14:00 y 15:00–20:00
+       </td>
+      </tr>
+      <tr class="border-b border-petrol/15" data-dia="3">
+       <th class="py-3 pr-3 align-top font-[inherit]" scope="row">
+        Miércoles
+       </th>
+       <td class="py-3 text-right">
+        9:00–14:00 y 15:00–20:00
+       </td>
+      </tr>
+      <tr class="border-b border-petrol/15" data-dia="4">
+       <th class="py-3 pr-3 align-top font-[inherit]" scope="row">
+        Jueves
+       </th>
+       <td class="py-3 text-right">
+        9:00–14:00 y 15:00–20:00
+       </td>
+      </tr>
+      <tr class="border-b border-petrol/15" data-dia="5">
+       <th class="py-3 pr-3 align-top font-[inherit]" scope="row">
+        Viernes
+       </th>
+       <td class="py-3 text-right">
+        9:00–14:00 y 15:00–20:00
+       </td>
+      </tr>
+      <tr class="border-b border-petrol/15" data-dia="6">
+       <th class="py-3 pr-3 align-top font-[inherit]" scope="row">
+        Sábado
+       </th>
+       <td class="py-3 text-right">
+        9:00–12:00
+       </td>
+      </tr>
+      <tr class="border-b border-petrol/15" data-dia="0">
+       <th class="py-3 pr-3 align-top font-[inherit]" scope="row">
+        Domingo
+       </th>
+       <td class="py-3 text-right">
+        Cerrado
+       </td>
+      </tr>
+     </tbody>
+    </table>
+   </div>
+  </div>
+ </section>
+</main>
+<!-- ===== PIE DE PÁGINA ===== -->
+<footer class="bg-deep py-10 text-base text-white/70">
+ <div class="wrap">
+  Claudia Ardid Fisioterapia, Carrer Josep Català i Rufà, 1, local 7, 43004 Tarragona
+ </div>
+</footer>
+
+
+<script>
+// Frases del mapa "¿Dónde te duele?". Cambia solo el texto entre comillas.
+const ZONAS = {
+  cuello: { nombre: "Cuello y cervicales", frase: "Claudia me ayudó con mi dolor habitual de cuello.", quien: "Adrián R." },
+  hombro: { nombre: "Hombro", frase: "Fui con un dolor en el hombro que hacía tres meses que ya me estaba tratando con otro profesional y no remitía el dolor.", quien: "SC" },
+  espalda: { nombre: "Espalda y trapecio", frase: "Ahora tras tres sesiones estoy como nueva.", quien: "Verónica S." },
+  codo: { nombre: "Codo", frase: "Me trataron una lesión de codo con mucho éxito en pocas sesiones.", quien: "Fernando M." },
+  cadera: { nombre: "Ingle y glúteo", frase: "Fui por un dolor en ingle y con la primera sesión ya me noté una gran mejoría.", quien: "Ma Dulce N." },
+  pierna: { nombre: "Pierna y periostitis", frase: "A las pocas sesiones notar una mejoría increíble que me ha permitido no parar de correr.", quien: "Carlos B." },
+  pie: { nombre: "Tobillo y pie", frase: "Desde mi primera cita, he notado una mejora significativa en mi movilidad (fascitis plantar).", quien: "Joana S." }
+};
+const TELEFONO = '34618448233';
+
+const botones = document.querySelectorAll('button[data-zona]');
+const puntos = document.querySelectorAll('g[data-zona]');
+const ping = document.getElementById('ping');
+
+function elegir(id) {
+  const z = ZONAS[id];
+  document.getElementById('cita').textContent = '“' + z.frase + '”';
+  document.getElementById('autor').textContent = z.quien + ', reseña en Google';
+  document.getElementById('enlace-zona').href = 'https://wa.me/' + TELEFONO + '?text=' +
+    encodeURIComponent('Hola, me gustaría pedir cita. Me duele: ' + z.nombre.toLowerCase() + '.');
+  botones.forEach(b => {
+    const on = b.dataset.zona === id;
+    b.setAttribute('aria-pressed', on);
+    b.classList.toggle('border-turq', on);
+    b.classList.toggle('bg-turq', on);
+    b.classList.toggle('font-semibold', on);
+    b.classList.toggle('text-deep', on);
+    b.classList.toggle('border-white/25', !on);
+    b.classList.toggle('hover:border-turq', !on);
+  });
+  puntos.forEach(g => {
+    const c = g.querySelector('.punto');
+    const on = g.dataset.zona === id;
+    c.setAttribute('r', on ? 7 : 4);
+    c.setAttribute('fill', on ? '#19b7b0' : '#fff');
+    if (on) { ping.setAttribute('cx', c.getAttribute('cx')); ping.setAttribute('cy', c.getAttribute('cy')); }
+  });
+}
+botones.forEach(b => b.addEventListener('click', () => elegir(b.dataset.zona)));
+puntos.forEach(g => g.addEventListener('click', () => elegir(g.dataset.zona)));
+elegir('cuello');
+
+// Marca en negrita el día de hoy en el horario
+const hoy = String(new Date().getDay());
+document.querySelectorAll('tr[data-dia]').forEach(tr => {
+  if (tr.dataset.dia === hoy) {
+    tr.classList.add('font-bold', 'text-petrol');
+    tr.querySelector('th').append(' (hoy)');
+  }
+});
+</script>
+</body>
+</html>
